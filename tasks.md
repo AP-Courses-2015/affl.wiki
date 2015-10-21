@@ -1,1 +1,0 @@
-![tasks](https://pp.vk.me/c622518/v622518708/5a94b/goQUf7Rskrc.jpg)
