@@ -1,1 +1,0 @@
-![task](file:///C:/Users/Natalia-PC/Documents/goQUf7Rskrc.jpg)
